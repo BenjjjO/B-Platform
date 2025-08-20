@@ -1,0 +1,1 @@
+Developed a responsive landing page using HTML, CSS, and JavaScript. The project includes a hero section with CTA buttons, features grid, pricing plans, and a contact section. Designed with clean UI, smooth animations, and reusable components for a modern SaaS-style platform.
